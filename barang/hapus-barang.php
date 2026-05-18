@@ -1,14 +1,14 @@
 <?php
 include("../koneksi.php");
 
-if(isset($_GET['kode_brg'])) {
+if(isset($_GET['id'])) {
 $kode_brg = $_GET['id']; 
 
-$sql = "DELETE FROM barang WHERE kode_brg=$kode_brg";
+$sql = "DELETE FROM barang WHERE id=$id";
 $query = mysqli_query($db, $sql);
 
 if($query){
-    header('Location: data-barang.php');
+    header('Location: daftar-buku.php');
 } else {
     die("gagal menghapus...");
 }

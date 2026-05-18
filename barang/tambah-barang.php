@@ -9,21 +9,21 @@ include '../koneksi.php';
     <title>Document</title>
 </head>
 <body>
-    <h1>Tambah barang</h1>
-    <form action="proses-barang.php" method ="post">
+    <h1>Daftar Buku</h1>
+    <form action="proses-tambah-buku.php" method ="post">
         <fieldset>
         <br>
-        Kode barang: <input type="text" name="kode_brg"><br />
+        id: <input type="text" name="id"><br />
         <br>
-        Nama barang: <input type="text" name="nama_brg"><br />
+        judul: <input type="text" name="judul"><br />
         <br>
-        Merk: <input type="text" name="merk"><br />
+        penulis: <input type="text" name="penulis"><br />
         <br>
-        Harga Barang: <input type="number" name="harga"><br />
+        penerbit: <input type="number" name="penerbit"><br />
         <br>
-        Jumlah Persediaan: <input type="number" name="jml"><br />
+        tahun_terbit: <input type="number" name="tahun_terbit"><br />
         <br>
-
+        
         <button type="submit" name="submit">Simpan</button>
     </fieldset>
     </form>

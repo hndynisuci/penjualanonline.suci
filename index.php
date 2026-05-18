@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wabsite penjualan online</title>
+    <title>Sistem Buku Perpustakaan</title>
 </head>
 <body>
-    <h1>Selamat datang di toko Makmur Sejahteta Prima Negara!</h1>
+    <h1>Selamat Datang di Sistem Buku Perpustakaan</h1>
     <br>
     <br>
     <h4>Menu</h4>

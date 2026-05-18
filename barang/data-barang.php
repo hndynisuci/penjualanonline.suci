@@ -10,7 +10,7 @@ include("../koneksi.php");
     <title>Document</title>
 </head>
 <body>
-    <h1>Data Barang</h1>
+    <h1>Daftar Buku</h1>
     <nav>
         <ul>
             <li><a href="../index.php">kembali</a></li>

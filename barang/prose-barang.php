@@ -1,7 +1,7 @@
 <?php
 include("../koneksi.php");
 
-if(isset($_GET['kode_brg'])) {
+if(isset($_GET['sumbit'])) {
 $kode_brg = $_GET['id']; 
 
 $sql = "DELETE FROM barang WHERE kode_brg=$kode_brg";
